@@ -18,11 +18,11 @@ Android 端「屏幕翻译」应用，专门针对**日文漫画**优化：实�
 
 ## 效果概览
 
-| 翻译覆盖效果 | 应用主界面 |
+| 主页 | 选择翻译引擎 |
 |---|---|
-| ![翻译覆盖效果](docs/images/overview-translation-overlay.png) | ![应用主界面](docs/images/overview-settings-ui.png) |
+| ![主页](docs/images/screenshot-home.jpg) | ![选择翻译引擎](docs/images/screenshot-engines.jpg) |
 
-> 以上为 **AI 生成的概念示意图**（用于展示交互形态，非真机截图）。译文按气泡形状就地覆盖，竖排气泡的译文同样竖排。
+> 以上为 **Android 真机截图**（版本 v1.5.0）。译文按气泡形状就地覆盖，竖排气泡的译文同样竖排。
 
 ### 核心特性
 
